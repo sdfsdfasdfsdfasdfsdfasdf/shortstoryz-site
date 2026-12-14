@@ -3,392 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ShortStory Studio</title>
-<meta name="claude:search" content="A sales page for ShortStory Studio, a $19.99 Claude Code skill and video engine that turns an 'In this town...' idea into a finished vertical story short with blocky characters, a narrator voice and one-word captions. It plays two real demo videos in phone frames, shows four story moods, the steps, the slash commands, a story-idea spinner, requirements and an FAQ. Snowy night colours with caption yellow, like a creator tool or info-product landing page.">
+<title>ShortStory Studio: coming soon</title>
+<meta name="description" content="Type one idea, get a finished story short with blocky characters, a voice and captions. Coming soon: claim 20% off early.">
+<meta property="og:title" content="ShortStory Studio: coming soon">
+<meta property="og:description" content="Type one idea, get a finished story short. Claim 20% off before launch.">
+<meta property="og:image" content="https://shortstoryz.com/kai.jpg">
+<link rel="icon" href="kai.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#12143a;--deep:#0a0b24;--card:#1d2152;--line:#2e3478;--ink:#f6f4ff;--mute:#bcc0e6;--yel:#ffd60a;--pink:#ff8fa3;--snow:#eef3fa}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.logo,.price,.big{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400}
-h1{font-size:clamp(40px,6vw,64px);line-height:1.03;margin:0 0 18px}
-h2{font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:0 0 12px}
-h3{font-size:24px;margin:0 0 6px;line-height:1.1}
-p{margin:0 0 14px;max-width:62ch}
+h1,h2,.logo,.big{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400}
+h1{font-size:clamp(40px,6.4vw,70px);line-height:1.02;margin:0 0 16px}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 10px}
+p{margin:0 0 14px;max-width:58ch}
 a{color:inherit}
 img,video{max-width:100%;display:block}
-.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:19px;color:#dcdcf5}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:16px;border:0;font:800 17px Inter,sans-serif;cursor:pointer;text-decoration:none;background:var(--yel);color:#12143a;box-shadow:0 6px 0 #b38f00}
-.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #b38f00}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
-.btn:focus-visible,summary:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
 .note{font-size:13px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
 
-nav{position:sticky;top:0;z-index:5;background:rgba(10,11,36,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:22px;align-items:center}
-.logo{font-size:25px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px;white-space:nowrap}
+nav{padding:16px 0}
+nav .wrap{display:flex;align-items:center;gap:16px}
+.logo{font-size:25px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
 .logo i{width:30px;height:30px;border-radius:9px 9px 7px 7px;background:var(--snow);position:relative;box-shadow:inset -5px -5px 0 rgba(0,0,0,.16)}
 .logo i::before,.logo i::after{content:"";position:absolute;top:9px;width:5px;height:9px;border-radius:3px;background:#12143a}
 .logo i::before{left:8px}.logo i::after{right:8px}
-nav .links{display:flex;gap:22px;font-weight:600;color:var(--mute)}
-nav .links a{text-decoration:none}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px;box-shadow:0 4px 0 #b38f00}
-@media(max-width:860px){nav .links{display:none}}
+.soon{font:800 13px Inter;letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:#12143a;padding:6px 12px;border-radius:999px}
 
-/* hero: snowy dusk */
-.hero{background:linear-gradient(180deg,#1c2350 0%,#4a3f7a 48%,#b9607a 78%,#f39a5e 100%);position:relative;overflow:hidden;padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:end;position:relative;z-index:1}
+.hero{background:linear-gradient(180deg,#1c2350 0%,#3a3670 45%,#8a5480 80%,#c9708a 100%);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(70px,8vw,110px);position:relative;z-index:1}
 @media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-.hero .copy{padding-bottom:clamp(40px,6vw,90px)}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0 14px;align-items:center}
-.flakes{position:absolute;inset:0;pointer-events:none;opacity:.8;background-image:radial-gradient(2px 2px at 8% 20%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 30% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 55% 30%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 78% 10%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 36%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 18% 58%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 44% 70%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 66% 62%,#fff 50%,transparent 51%)}
-.ground{position:absolute;left:0;right:0;bottom:0;height:70px;background:var(--snow);border-radius:50% 50% 0 0/40px 40px 0 0}
-.hero .ph{max-width:320px;margin:0 auto;position:relative;z-index:1}
-.ph{background:#07081a;border-radius:36px;padding:9px;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 2px #2b3170}
-.ph video,.ph img{border-radius:28px;aspect-ratio:9/16;object-fit:cover;width:100%;background:#000}
-.sound{position:absolute;right:20px;bottom:22px;min-height:44px;padding:0 14px;border-radius:12px;border:0;background:rgba(0,0,0,.6);color:#fff;font:700 14px Inter;cursor:pointer}
+.flakes{position:absolute;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(2px 2px at 8% 20%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 30% 12%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 52% 30%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 74% 16%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 40%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 18% 55%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 62% 62%,#fff 50%,transparent 51%)}
+.ground{position:absolute;left:0;right:0;bottom:0;height:60px;background:var(--snow);border-radius:50% 50% 0 0/36px 36px 0 0}
+.lead{font-size:19px;color:#e2e2f8}
 
-/* demos */
-.demos{background:var(--snow);color:#12143a}
-.demos .note{color:#4a4f7a}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:30px}
-@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
-.demo{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:center}
-@media(max-width:420px){.demo{grid-template-columns:minmax(0,1fr)}}
-.demo .ph{box-shadow:0 20px 40px rgba(18,20,58,.3)}
-.tag{display:inline-block;font:800 13px Inter;padding:4px 12px;border-radius:999px;margin:0 6px 10px 0}
-.demo p{color:#3a3f6a;font-size:15px}
+.claim{margin-top:24px;background:#fff;color:#12143a;border-radius:26px;padding:clamp(20px,3vw,28px);box-shadow:0 10px 0 var(--yel);max-width:540px}
+.claim .big{font-size:clamp(34px,4.4vw,46px);line-height:1;margin:0 0 6px}
+.claim .big b{color:#e8453c;font-weight:400}
+.claim p{color:#3a3f6a;margin-bottom:16px;font-size:15px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+input[type=email]{flex:1 1 220px;min-height:54px;border-radius:14px;border:2px solid #cfd3ee;padding:0 16px;font:600 16px Inter;color:#12143a;background:#f6f7fe}
+input[type=email]:focus{border-color:#12143a;outline:none}
+.btn{min-height:54px;padding:0 24px;border-radius:14px;border:0;font:800 17px Inter;cursor:pointer;background:#12143a;color:#fff;box-shadow:0 5px 0 #05060f}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #05060f}
+.btn[disabled]{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px}
+.msg{margin:12px 0 0;font-size:14px;color:#b3261e;min-height:1.2em}
+.done{display:none}
+.claim.ok form,.claim.ok .msg,.claim.ok .ask{display:none}
+.claim.ok .done{display:block}
+.code{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 12px}
+.code span{font:400 34px "Lilita One";letter-spacing:.06em;background:#fff4c2;border:3px dashed #12143a;border-radius:14px;padding:4px 18px}
+.copy{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid #12143a;background:#fff;font:800 14px Inter;cursor:pointer}
 
-/* moods */
-.moods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
-@media(max-width:980px){.moods{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.moods{grid-template-columns:minmax(0,1fr)}}
-.mood{background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
-.mood img{aspect-ratio:4/5;object-fit:cover;width:100%}
-.mood div{padding:18px 20px 22px}
-.mood h3{font-size:28px}
-.mood p{color:var(--mute);font-size:15px;margin:0}
-.mood small{display:block;margin-top:10px;font-size:13px;color:var(--mute)}
+.kai{position:relative;max-width:420px;margin:0 auto}
+.kai img{border-radius:50%;aspect-ratio:1;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 8px rgba(255,255,255,.12)}
+.bubble{position:absolute;left:-6%;top:4%;background:#fff;color:#12143a;font:400 22px "Lilita One";padding:10px 16px;border-radius:18px 18px 18px 4px;box-shadow:0 6px 0 rgba(0,0,0,.2)}
 
-/* steps */
-.how{background:var(--deep)}
-.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-.steps li{background:var(--card);border-radius:22px;padding:22px}
-.steps b{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;font:400 24px "Lilita One";color:#12143a;margin-bottom:14px}
-.steps p{color:var(--mute);margin:0;font-size:15px}
-.who{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:#2b3373;color:#dfe2ff}
+.peek{background:var(--snow);color:#12143a;padding-block:clamp(44px,6vw,80px)}
+.peek .note{color:#4a4f7a}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:26px}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr);max-width:360px}}
+.ph{background:#07081a;border-radius:32px;padding:8px;box-shadow:0 20px 40px rgba(18,20,58,.3)}
+.ph video{border-radius:25px;aspect-ratio:9/16;object-fit:cover;width:100%;background:#000}
+.cap{font-weight:800;margin:12px 4px 0}
+.cap small{display:block;font-weight:600;color:#4a4f7a}
 
-/* commands */
-.cmds .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:880px){.cmds .wrap{grid-template-columns:minmax(0,1fr)}}
-.term{background:#07081a;border-radius:20px;padding:6px 0;box-shadow:inset 0 0 0 2px var(--line)}
-.term div{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:14px;padding:11px 20px;border-bottom:1px solid #1a1d48}
-.term div:last-child{border:0}
-.term code{color:var(--yel);font:600 15px ui-monospace,Consolas,monospace}
-.term span{color:var(--mute);font-size:15px}
-@media(max-width:520px){.term div{grid-template-columns:minmax(0,1fr);gap:2px}}
-
-/* spinner */
-.spin{background:var(--deep)}
-.spin .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:880px){.spin .wrap{grid-template-columns:minmax(0,1fr)}}
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 0}
-.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Inter;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:#12143a;border-color:var(--ink)}
-.idea{background:var(--snow);color:#12143a;border-radius:28px;padding:clamp(22px,3.5vw,40px);box-shadow:0 10px 0 #9aa3d6}
-.idea .line{font:400 clamp(26px,3.4vw,40px)/1.12 "Lilita One",sans-serif;margin:0 0 14px;max-width:none}
-.idea .twist{font-weight:600;font-size:18px;margin:0 0 20px;max-width:none;color:#3a3f6a}
-.idea .row{display:flex;gap:12px;flex-wrap:wrap}
-.idea .btn{background:#12143a;color:#fff;box-shadow:0 5px 0 #05060f}
-.idea .btn.ghost{background:transparent;color:#12143a;box-shadow:inset 0 0 0 2px #c4c9ea}
-
-/* kit */
-.kit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:900px){.kit .wrap{grid-template-columns:minmax(0,1fr)}}
-.items{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media(max-width:600px){.items{grid-template-columns:minmax(0,1fr)}}
-.items li{background:var(--card);border-radius:18px;padding:18px}
-.items b{display:block;font-size:17px;margin-bottom:4px}
-.items span{color:var(--mute);font-size:15px}
-.buy{position:sticky;top:90px;background:#fff;color:#12143a;border-radius:28px;padding:30px;box-shadow:0 12px 0 var(--yel)}
-.buy .price{font-size:72px;line-height:1}
-.buy .price small{font:700 16px Inter;color:#555a80;margin-left:6px}
-.buy ul{padding-left:20px;margin:16px 0 22px}
-.buy li{margin-bottom:6px}
-.buy .btn{width:100%;background:#12143a;color:#fff;box-shadow:0 6px 0 #05060f}
-.buy .note{color:#555a80;margin-top:14px}
-
-/* needs */
-.needs{background:var(--deep)}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
-@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
-.need{border:2px solid var(--line);border-radius:20px;padding:22px}
-.need p{color:var(--mute);margin:0}
-
-/* faq */
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
-@media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
-details{border-bottom:2px solid var(--line);padding:4px 0}
-summary{cursor:pointer;font-weight:800;font-size:18px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:400 30px "Lilita One";color:var(--yel)}
-details[open] summary::after{content:"–"}
-details p{color:var(--mute)}
-
-.final{background:var(--yel);color:#12143a;text-align:center}
-.final p{margin-inline:auto}
-.final .btn{background:#12143a;color:#fff;box-shadow:0 6px 0 #05060f}
-footer{background:#07081a;color:var(--mute);padding:32px max(5vw,16px);font-size:14px}
-footer .wrap{display:grid;gap:8px}
-dialog{border:0;border-radius:24px;padding:28px;max-width:440px;width:calc(100% - 32px);background:#fff;color:#12143a}
-dialog::backdrop{background:rgba(5,6,20,.7)}
-dialog .btn{background:#12143a;color:#fff;box-shadow:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
+.what{padding-block:clamp(44px,6vw,80px)}
+.list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px;padding:0;list-style:none}
+@media(max-width:900px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.list{grid-template-columns:minmax(0,1fr)}}
+.list li{background:var(--card);border-radius:20px;padding:20px}
+.list b{display:block;font:400 24px "Lilita One";margin-bottom:4px}
+.list span{color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:14px}
 </style>
 </head>
 <body>
+<nav><div class="wrap"><a class="logo" href="/"><i></i>ShortStory Studio</a><span class="soon">Coming soon</span></div></nav>
 
-<nav>
-  <a class="logo" href="#top"><i></i>ShortStory Studio</a>
-  <div class="links"><a href="#demos">Demos</a><a href="#moods">Moods</a><a href="#how">How it works</a><a href="#commands">Commands</a><a href="#faq">FAQ</a></div>
-  <a class="btn" href="#kit">Get it, $19.99</a>
-</nav>
-
-<header class="band hero" id="top">
+<header class="hero">
   <div class="flakes"></div>
-  <div class="ground"></div>
   <div class="wrap">
-    <div class="copy">
-      <h1>Type one story idea. Get a finished 60-second short.</h1>
-      <p class="lead">ShortStory Studio is a Claude Code skill and a video engine on your own computer. Claude writes the "In this town…" story, a natural narrator voices it, and the engine builds the sets, acts out every line and adds one-word captions.</p>
-      <div class="cta">
-        <a class="btn" href="#kit">Get lifetime access, $19.99</a>
-        <a class="btn ghost" href="#demos">Watch the demos</a>
+    <div>
+      <h1>Type one idea.<br>Get a story short.</h1>
+      <p class="lead">ShortStory Studio turns one line, like "In this town, the mall never closes", into a finished vertical video: blocky characters, full sets, a narrator and one-word captions. Horror, Feel-Good, Funny or Tearjerker.</p>
+      <div class="claim" id="claim">
+        <div class="ask">
+          <div class="big">It's not out yet. <b>Get 20% off</b> early.</div>
+          <p>Drop your email and claim the early-bird code now. We'll email you the day it launches.</p>
+        </div>
+        <form id="f" novalidate>
+          <label class="hp" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Your email">
+          <button class="btn" id="go" type="submit">Claim 20% off</button>
+        </form>
+        <p class="msg" id="msg" role="status"></p>
+        <div class="done">
+          <div class="big">You're in! 🎉</div>
+          <p>Your early-bird code, good for 20% off at launch:</p>
+          <div class="code"><span id="code">EARLY20</span><button class="copy" id="copy" type="button">Copy</button></div>
+          <p class="note" style="color:#4a4f7a">We'll email you the day it goes live. No spam, just the launch.</p>
+        </div>
       </div>
-      <p class="note">Demo website. The price and checkout are samples and not on sale yet.</p>
     </div>
-    <div class="ph" style="margin-bottom:-60px">
-      <video id="hookv" src="hook.mp4" poster="town.jpg" autoplay muted loop playsinline aria-label="The first seconds of The Seeker: a snowy blocky town at dusk with one-word captions"></video>
+    <div class="kai">
+      <img src="kai.jpg" alt="Kai, a blocky kid in an orange hoodie holding a flashlight, with a faceless man in a suit behind him" width="720" height="720">
+      <div class="bubble">Almost ready…</div>
     </div>
   </div>
+  <div class="ground"></div>
 </header>
 
-<section class="band demos" id="demos">
+<section class="peek">
   <div class="wrap">
-    <h2>Made start to finish with ShortStory Studio</h2>
-    <p>Both videos came from one story idea each. Nothing was edited by hand afterwards. Tap to play with sound.</p>
-    <div class="two">
-      <div class="demo">
-        <div class="ph"><video src="seeker.mp4" poster="town.jpg" controls playsinline preload="none" aria-label="The Seeker, full video"></video></div>
-        <div>
-          <span class="tag" style="background:#1d2152;color:#fff">Horror</span><span class="tag" style="background:#dde2f6">66 seconds</span>
-          <h3>The Seeker</h3>
-          <p>Every winter the whole town plays hide and seek, and the Seeker always wins. Nate's brother was found last year. This year, Nate hides in the woods it comes from.</p>
-          <p class="note">3 sets, 29 shots, one voice take, no music.</p>
-        </div>
-      </div>
-      <div class="demo">
-        <div class="ph"><video src="blueface.mp4" poster="poster1.jpg" controls playsinline preload="none" aria-label="Blue Face, full video"></video></div>
-        <div>
-          <span class="tag" style="background:#3d7cf0;color:#fff">Funny</span><span class="tag" style="background:#dde2f6">53 seconds</span>
-          <h3>Blue Face</h3>
-          <p>Tell a lie and your face turns blue. So why doesn't Theo's? His lies are coming true instead, until Mom asks one more question.</p>
-          <p class="note">An earlier build, with on-screen stickers the current version leaves out.</p>
-        </div>
-      </div>
+    <h2>Made with it</h2>
+    <p class="note">Every frame, voice and caption below came out of the kit from a single idea.</p>
+    <div class="three">
+      <div><div class="ph"><video src="seeker.mp4" poster="town.jpg" controls playsinline preload="none"></video></div><p class="cap">The Seeker<small>Horror</small></p></div>
+      <div><div class="ph"><video src="blueface.mp4" poster="poster1.jpg" controls playsinline preload="none"></video></div><p class="cap">Blue Face<small>Horror</small></p></div>
+      <div><div class="ph"><video src="hook.mp4" poster="poster.jpg" controls playsinline preload="none"></video></div><p class="cap">The hook<small>First 3 seconds</small></p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="moods">
+<section class="what">
   <div class="wrap">
-    <h2>Pick a mood, get the right ending</h2>
-    <p>A mood sets the kind of twist, how the narrator reads it, and the pacing of the cuts.</p>
-    <div class="moods" id="moodcards"></div>
+    <h2>What you'll get</h2>
+    <ul class="list">
+      <li><b>One command</b><span>Pick a mood, get a story idea, a script and a finished video.</span></li>
+      <li><b>Our own engine</b><span>Blocky characters, real-scale sets, faces and acting built in.</span></li>
+      <li><b>A narrator</b><span>A natural voice, with a free voice option built in.</span></li>
+      <li><b>Lifetime</b><span>Pay once. Every update included.</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="band how" id="how">
-  <div class="wrap">
-    <h2>From one sentence to a posted video</h2>
-    <p>You stay in charge of the story. Claude and the engine do the slow parts.</p>
-    <ol class="steps" id="steps"></ol>
-  </div>
-</section>
-
-<section class="band cmds" id="commands">
-  <div class="wrap">
-    <div>
-      <h2>Ten commands, that's the whole tool</h2>
-      <p>Type them in Claude Code. Each one asks before it spends anything or changes your video.</p>
-    </div>
-    <div class="term" id="cmdlist"></div>
-  </div>
-</section>
-
-<section class="band spin" id="ideas">
-  <div class="wrap">
-    <div>
-      <h2>Stuck? Spin a story</h2>
-      <p>Every good one starts with a rule that sounds normal and hides something. Pick a mood and spin.</p>
-      <div class="chips" id="chips" role="group" aria-label="Mood"></div>
-      <p class="note" style="margin-top:14px">This demo mixes lines from a short list in your browser. In the kit, Claude writes the full story.</p>
-    </div>
-    <div class="idea" aria-live="polite">
-      <p class="line" id="line">In this town, the streetlights go out at nine, and every house keeps a lamp burning in the window.</p>
-      <p class="twist" id="twist">Mom says the lamps keep us safe. Tonight I looked closer at ours.</p>
-      <div class="row">
-        <button class="btn" id="spinb" type="button">Spin a new story</button>
-        <button class="btn ghost" id="copy" type="button">Copy</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band kit" id="kit">
-  <div class="wrap">
-    <div>
-      <h2>What's in the kit</h2>
-      <p>Everything to make the video on your own computer. No game, no screen recording and no AI video generator.</p>
-      <ul class="items" id="items"></ul>
-    </div>
-    <aside class="buy">
-      <h3>ShortStory Studio</h3>
-      <div class="price">$19.99<small>one time</small></div>
-      <ul>
-        <li>Lifetime access</li>
-        <li>Every future update, free</li>
-        <li>Post your videos anywhere, including monetised accounts</li>
-      </ul>
-      <button class="btn" id="buy" type="button">Get lifetime access</button>
-      <p class="note">Sample price on a demo site. Checkout is not connected.</p>
-    </aside>
-  </div>
-</section>
-
-<section class="band needs">
-  <div class="wrap">
-    <h2>What you need</h2>
-    <div class="grid3" id="needs"></div>
-  </div>
-</section>
-
-<section class="band faq" id="faq">
-  <div class="wrap">
-    <div><h2>Questions</h2><p>Ask anything else before you buy.</p></div>
-    <div id="qs"></div>
-  </div>
-</section>
-
-<section class="band final">
-  <div class="wrap">
-    <h2>Your first story is one sentence away</h2>
-    <p>One payment of $19.99, and every update after that is free.</p>
-    <a class="btn" href="#kit">Get ShortStory Studio</a>
-  </div>
-</section>
-
-<footer><div class="wrap">
-  <span>ShortStory Studio, a demo product website.</span>
-  <span>Built on open-source work under the MIT License, including claude-shorts-skills and roblox-in-this-town.</span>
-  <span>Not affiliated with Anthropic, ElevenLabs, Roblox Corporation or Mojang. Claude is a product of Anthropic.</span>
-</div></footer>
-
-<dialog id="dlg">
-  <h3>Demo checkout</h3>
-  <p>This is a demo website, so nothing is sold and no payment is taken. On the live site this button opens checkout for ShortStory Studio at $19.99.</p>
-  <button class="btn" id="close" type="button">Got it</button>
-</dialog>
+<footer><div class="wrap">© 2026 ShortStory Studio · shortstoryz.com</div></footer>
 
 <script>
-{
-const $=s=>document.querySelector(s);
-
-const moods=[
- ['reveal.jpg','The masked Seeker standing in a dark snowy forest','Horror','A creepy rule, a friend who changes, a reveal of what the rule really is, and an ending that loops back on the narrator.','From The Seeker'],
- ['end.jpg','Two brothers and their mom on a sunny street, one face turned blue','Feel-Good','Something goes wrong, the family pulls together, and the last line lands warm.','From Blue Face'],
- ['dog.jpg','A blocky dog eating a sandwich off a red checker kitchen floor','Funny','Fast cuts, a rule taken too literally, and a payoff you can see coming one second too late.','From Blue Face'],
- ['poster.jpg','A MISSING poster for a boy named Cole in the snow','Tearjerker','A loss, a quiet build, and a bittersweet ending that earns its last line.','Frame from The Seeker']];
-$('#moodcards').innerHTML=moods.map(m=>`<article class="mood"><img src="${m[0]}" alt="${m[1]}" loading="lazy"><div><h3>${m[2]}</h3><p>${m[3]}</p><small>${m[4]}</small></div></article>`).join('');
-
-const steps=[
- ['#ffd60a','Pitch an idea','One line is enough: "In this town, everyone plays hide and seek on the first night of winter." Or let /shortstory-idea pitch some.','You'],
- ['#ff8fa3','Claude writes it','A 40 to 70 second script in the mood you picked, with a named narrator, a twist and a real ending. You approve it first.','Claude'],
- ['#8fd0ff','The narrator reads it','A natural voice records it in one take through ElevenLabs, and every word is timed for the captions.','ElevenLabs'],
- ['#b4f08a','Claude directs it','Sets, cast, camera moves and action for every line, so nobody just stands around.','Claude'],
- ['#ffb27a','The engine renders it','A 1080×1920 video with one-word captions that never spoil the next line, rendered on your computer.','Your PC'],
- ['#c9b4ff','You post it','Add a trending sound in TikTok or Reels, since the kit leaves music out on purpose, and post.','You']];
-$('#steps').innerHTML=steps.map((s,i)=>`<li><b style="background:${s[0]}">${i+1}</b><h3>${s[1]}</h3><p>${s[2]}</p><span class="who">${s[3]}</span></li>`).join('');
-
-const cmds=[
- ['/shortstory-new','Start a story from your idea'],
- ['/shortstory-idea','Get story pitches to rate'],
- ['/shortstory-mood','Pick Horror, Feel-Good, Funny or Tearjerker'],
- ['/shortstory-voice','Choose or change the narrator'],
- ['/shortstory-character','Design a character: hair, clothes, colours'],
- ['/shortstory-preview','See stills of every shot before rendering'],
- ['/shortstory-fix','Say what is wrong in plain words'],
- ['/shortstory-make','Render the finished video'],
- ['/shortstory-setup','First-time install, step by step'],
- ['/shortstory-help','What to type next']];
-$('#cmdlist').innerHTML=cmds.map(c=>`<div><code>${c[0]}</code><span>${c[1]}</span></div>`).join('');
-
-const ideas={
- Horror:[['In this town, the streetlights go out at nine, and every house keeps a lamp burning in the window.','Mom says the lamps keep us safe. Tonight I looked closer at ours.'],
-  ['In this town, there is a Lost and Found box at the school gate. Anything you lose is inside by morning.','Last month my little sister got lost at the fair.'],
-  ['In this town, on your twelfth birthday, you pick one of two doors.','Everybody picks red. Everybody comes back with a ribbon on their wrist.'],
-  ['In this town, nobody is allowed to stop smiling. Not even for a second.','At Grandma\'s funeral, Mom cried.']],
- 'Feel-Good':[['In this town, every kid gets one wish on their tenth birthday.','My brother used his on me, and never told me what it was.'],
-  ['In this town, the bakery gives free bread to anyone who looks sad.','Mr. Jones has been sad every morning for six years.'],
-  ['In this town, your dog can talk for one day a year.','Ours waited all year to say one sentence.']],
- Funny:[['In this town, whoever eats the last slice of pizza becomes mayor for a day.','There has been one slice on our table for three days.'],
-  ['In this town, if you tell a lie, your face turns blue.','Except my little brother\'s. His lies come true.'],
-  ['In this town, gravity turns off for one minute a year. Nobody knows when.','Mr. Henderson says it is a myth. He wears flip-flops.']],
- Tearjerker:[['In this town, when someone leaves, they leave their shadow behind.','Dad\'s shadow still sits at the end of the table every night.'],
-  ['In this town, you can mail one letter to the past.','Grandpa saved his for sixty years. Today he gave it to me.'],
-  ['In this town, everyone\'s voice fades a little each year.','Mom recorded every bedtime story while she still could.']]};
-let mood='Horror',last=$('#line').textContent;
-const chips=$('#chips');
-chips.innerHTML=Object.keys(ideas).map(k=>`<button type="button" aria-pressed="${k===mood}">${k}</button>`).join('');
-const spin=()=>{const list=ideas[mood];let p;do{p=list[Math.floor(Math.random()*list.length)]}while(p[0]===last&&list.length>1);last=p[0];$('#line').textContent=p[0];$('#twist').textContent=p[1];};
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mood=b.textContent;for(const c of chips.children)c.setAttribute('aria-pressed',c===b);spin();});
-$('#spinb').addEventListener('click',spin);
-$('#copy').addEventListener('click',e=>{const b=e.currentTarget;navigator.clipboard.writeText($('#line').textContent+' '+$('#twist').textContent).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)}).catch(()=>{b.textContent='Select to copy'});});
-
-const items=[
- ['The video engine','Builds sets at true scale, acts out every line with blocky characters, moves the camera and renders the video.'],
- ['The Claude Code skill','Ten commands that take you from an idea to a finished render, asking before every big step.'],
- ['Four moods','Horror, Feel-Good, Funny and Tearjerker, each with its own story shape, voice direction and pacing.'],
- ['Ready-made sets','A snowy town at dusk, a family home with a kitchen, a bakery, a forest, a street with a school bus, and more to come.'],
- ['A cast you can restyle','Classic blocky characters with hoodies, plaid, jeans, hats and hair, plus faces from happy to terrified.'],
- ['Setup guide for Windows and Mac','Plain steps from zero to your first render, with fixes for the usual problems.']];
-$('#items').innerHTML=items.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
-
-const needs=[
- ['Claude Pro or higher','The kit runs in Claude Code, which comes with paid Claude plans. The free plan does not include it.'],
- ['An ElevenLabs account','For the narrator voice, connected to Claude. Our 50 to 65 second demos used about 900 to 1,100 credits each.'],
- ['A Windows PC or a Mac','Plus Node.js, a free install the setup guide walks you through. A graphics card makes rendering faster but is not required.']];
-$('#needs').innerHTML=needs.map(n=>`<div class="need"><h3>${n[0]}</h3><p>${n[1]}</p></div>`).join('');
-
-const qs=[
- ['Do I need Roblox or Minecraft?','No. The characters, sets and faces are drawn by the engine itself in its own blocky style. Nothing comes from any game.'],
- ['Why is there no music?','Most creators add a trending sound inside TikTok or Reels, and baked-in music clashes with it. Ask for music and the kit can add it.'],
- ['Can I change the narrator?','Yes. Run /shortstory-voice to pick another ElevenLabs voice. You can also record your own and drop it in.'],
- ['How long does a video take?','Claude writes and plans in minutes. Rendering a one-minute video took a few minutes on our PC; slower computers take longer.'],
- ['Can I monetise the videos?','Yes. The videos you make are yours to post and earn from.'],
- ['What if it does not work on my computer?','On a live site your refund policy goes here. This is a demo, so nothing is sold.']];
-$('#qs').innerHTML=qs.map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-
-const dlg=$('#dlg');
-$('#buy').addEventListener('click',()=>dlg.showModal());
-$('#close').addEventListener('click',()=>dlg.close());
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=$('#hookv');v.removeAttribute('autoplay');v.pause();v.controls=true;}
-}
+const API = 'https://shortstoryz-signup.audensattler.workers.dev/signup';
+const $ = s => document.querySelector(s);
+const claim = $('#claim'), msg = $('#msg'), go = $('#go');
+if (localStorage.getItem('ss_claimed')) claim.classList.add('ok');
+$('#f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = $('#email').value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = 'That email doesn\'t look right.'; return; }
+  msg.textContent = ''; go.disabled = true; go.textContent = 'Claiming…';
+  try {
+    const r = await fetch(API, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify({email, website: e.target.website.value})});
+    const j = await r.json();
+    if (!r.ok || !j.ok) throw new Error(j.error || 'failed');
+    if (j.code) $('#code').textContent = j.code;
+    localStorage.setItem('ss_claimed', '1');
+    claim.classList.add('ok');
+  } catch (err) {
+    msg.textContent = 'Something went wrong. Please try again.';
+  } finally { go.disabled = false; go.textContent = 'Claim 20% off'; }
+});
+$('#copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('#code').textContent); $('#copy').textContent = 'Copied!'; } catch { $('#copy').textContent = 'Select & copy'; }
+});
 </script>
 </body>
 </html>
