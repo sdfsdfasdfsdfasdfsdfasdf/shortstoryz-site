@@ -7,7 +7,7 @@
 <meta name="description" content="Type one idea, get a finished vertical story video: blocky characters, real sets, a narrator and captions synced to every word. Coming soon: claim 20% off early.">
 <meta property="og:title" content="ShortStory Studio: type one idea, get a story short">
 <meta property="og:description" content="Finished vertical story videos from a single idea. Claim 20% off before launch.">
-<meta property="og:image" content="https://shortstoryz.com/mirror.jpg">
+<meta property="og:image" content="https://shortstoryz.com/mirror2.jpg">
 <meta name="theme-color" content="#12143a">
 <link rel="icon" href="kai.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -187,7 +187,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 90px;color:var(--mute);fo
     </div>
     <div class="phone">
       <span class="tag">Made with it, unedited</span>
-      <video id="loop" src="loop.mp4" poster="loop.jpg" muted loop playsinline preload="metadata" aria-label="A clip from Mirror Drill: a boy counts at the bathroom mirror and his reflection stops"></video>
+      <video id="loop" src="loop2.mp4" poster="loop2.jpg" muted loop playsinline preload="metadata" aria-label="A clip from Mirror Drill: a boy counts at the bathroom mirror and his reflection stops"></video>
       <button class="sound" id="full" type="button">▶ Watch with sound</button>
     </div>
   </div>
@@ -200,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 90px;color:var(--mute);fo
     <h2>Three ideas. Three finished videos.</h2>
     <p class="note">Every frame, voice line and caption below came out of the kit. Tap one to play it with sound.</p>
     <div class="three">
-      <div><div class="ph"><video src="mirror.mp4" poster="mirror.jpg" controls playsinline preload="none"></video></div><p class="cap">Mirror Drill<small>Horror · 0:41</small></p><p class="hook">"If your reflection stops before you do, yell for a teacher."</p></div>
+      <div><div class="ph"><video src="mirror2.mp4" poster="mirror2.jpg" controls playsinline preload="none"></video></div><p class="cap">Mirror Drill<small>Horror · 0:42</small></p><p class="hook">"If your reflection stops before you do, yell for a teacher."</p></div>
       <div><div class="ph"><video src="headcount.mp4" poster="headcount.jpg" controls playsinline preload="none"></video></div><p class="cap">Headcount<small>Horror · 1:00</small></p><p class="hook">"Every school counts its classes at three o'clock. Twelve kids. It's always twelve."</p></div>
       <div><div class="ph"><video src="lost.mp4" poster="lost.jpg" controls playsinline preload="none"></video></div><p class="cap">Lost and Found<small>Horror · 1:45</small></p><p class="hook">"If nobody claims something in seven days, it keeps it."</p></div>
     </div>
@@ -335,7 +335,7 @@ const loop = document.getElementById('loop');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 new IntersectionObserver(es => es.forEach(e => { if (calm) return; e.isIntersecting ? loop.play().catch(() => {}) : loop.pause(); })).observe(loop);
 document.getElementById('full').addEventListener('click', () => {
-  const v = document.querySelector('video[src="mirror.mp4"]');
+  const v = document.querySelector('video[src="mirror2.mp4"]');
   v.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'center'});
   v.play().catch(() => {});
 });
